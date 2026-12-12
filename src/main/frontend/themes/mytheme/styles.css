@@ -1,0 +1,128 @@
+/* =========================================
+   HEADER
+   ========================================= */
+.main-header {
+    background-color: #BBDA99; /* Haupt-Header-Farbe (Grün) */
+    color: black;
+    padding: 0.5em 1.5em;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.main-header a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.main-header a:hover {
+    text-decoration: underline;
+}
+
+.main-header vaadin-button {
+    background: transparent;
+    color: black;
+}
+
+.main-header vaadin-button:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* =========================================
+   Haupt Bereich
+   ========================================= */
+.haupt-section {
+    background-color: #ADD7F9; /* Hellblau */
+    width: 100%;
+    padding: 4em 2em;
+    text-align: center;
+    justify-content: center;
+}
+
+.haupt-heading {
+    color: white;
+    margin-bottom: 0.5em;
+}
+
+.haupt-text p {
+    font-size: 1.1em;
+    color: #565656;
+    margin-bottom: 1.5em;
+}
+
+/* =========================================
+   StellenSuchButton
+   ========================================= */
+.big-search-button {
+    width: 280px;              /* Breite */
+    height: 50px;              /* Höhe */
+    font-size: 1.4rem;         /* Große Schrift */
+    font-weight: 600;
+
+    border-radius: 14px;       /* Abgerundete Ecken */
+    background-color: var(--lumo-primary-color);
+    color: white;
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.big-search-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.footer-section {
+    background-color: #635D85; /* lila */
+    color: #ffffff;
+    padding: 3em 2em;
+    width: 100%;
+}
+
+.footer-section a {
+    color: #c8e6c9;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+.footer-column {
+    min-width: 200px;
+}
+
+.footer-column h4 {
+    margin-bottom: 0.8em;
+    color: #ffffff;
+}
+
+.footer-column vaadin-text-field {
+    background-color: white;
+    border-radius: 8px;
+}
+
+.footer-column vaadin-button {
+    background-color: white;
+    color: #565656;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.footer-column vaadin-button:hover {
+    background-color: #388e3c;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 2em;
+    padding-top: 1em;
+    text-align: center;
+    font-size: 0.9em;
+    color: #e0e0e0;
+}

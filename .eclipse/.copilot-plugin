@@ -1,0 +1,6 @@
+#Vaadin Copilot Integration Runtime Properties
+#Sun Nov 23 14:21:13 CET 2025
+endpoint=http\://localhost\:52474/vaadin/copilot-ca5b79e9-0164-4474-9755-d631ebaa7277
+ide=eclipse
+supportedActions=write,writeBase64,delete,refresh,showInIde,undo,redo,getVaadinRoutes,getVaadinComponents,getVaadinEntities,getVaadinSecurity,getVaadinVersion,getModulePaths,compileFiles,restartApplication,reloadMavenModule,heartbeat
+version=1.0.0
