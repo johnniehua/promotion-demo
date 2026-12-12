@@ -74,6 +74,15 @@ public class HomeView extends VerticalLayout {
         description.getStyle().set("max-width", "800px");
         description.getStyle().set("white-space", "pre-line");
 
+        Paragraph description = new Paragraph(
+                "Diese Webseite wurde zu demo gründen gekürtzt \n" +
+                        "Funktionen zum Testen: Ansehen der Ausgeschriebenen Demo Stellen und Unternehmen sowie die jeweilige Such/Filter-funkion \n" +
+                        "Funtkionen die Wegfallen in dieser Demo: Regestrieren als Kunde oder Unternehmen, \n" +
+                        "Login Funktion und Sicherheitsprüfung auf zugriffsrechte der jeweiligen Seiten\n"+
+                        "Stellen auschreiben, bearbeiten und Löschen \n"+
+                        ""
+        );
+
         hero.add(title, subTitle, description);
         return hero;
     }

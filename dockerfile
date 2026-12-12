@@ -7,6 +7,7 @@ COPY . .
 
 RUN mvn -Pproduction -DskipTests clean package
 
+
 FROM eclipse-temurin:21-jre
 
 WORKDIR /app
