@@ -78,7 +78,7 @@ public class HomeView extends VerticalLayout {
                 "Diese Webseite wurde zu demo gründen gekürtzt \n" +
                         "Funktionen zum Testen: Ansehen der Ausgeschriebenen Demo Stellen und Unternehmen sowie die jeweilige Such/Filter-funkion \n" +
                         "Funtkionen die Wegfallen in dieser Demo: Regestrieren als Kunde oder Unternehmen, \n" +
-                       g "Login Funktion und Sicherheitsprüfung auf zugriffsrechte der jeweiligen Seiten\n"+
+                        "Login Funktion und Sicherheitsprüfung auf zugriffsrechte der jeweiligen Seiten\n"+
                         "Stellen auschreiben, bearbeiten und Löschen \n"+
                         ""
         );
